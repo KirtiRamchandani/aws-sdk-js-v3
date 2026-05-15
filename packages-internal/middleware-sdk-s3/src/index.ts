@@ -1,9 +1,97 @@
-export * from "./check-content-length-header";
-export * from "./region-redirect-endpoint-middleware";
-export * from "./region-redirect-middleware";
-export * from "./s3-expires-middleware";
-export * from "./s3-express/index";
-export * from "./s3Configuration";
-export * from "./throw-200-exceptions";
-export * from "./validate-bucket-name";
-export { S3RestXmlProtocol } from "./protocol/S3RestXmlProtocol";
+export {
+  checkContentLengthHeader,
+  checkContentLengthHeaderMiddlewareOptions,
+  getCheckContentLengthHeaderPlugin,
+  regionRedirectEndpointMiddleware,
+  regionRedirectEndpointMiddlewareOptions,
+  regionRedirectMiddleware,
+  regionRedirectMiddlewareOptions,
+  getRegionRedirectMiddlewarePlugin,
+  resolveS3Config,
+  s3ExpiresMiddleware,
+  s3ExpiresMiddlewareOptions,
+  getS3ExpiresMiddlewarePlugin,
+  S3ExpressIdentityCache,
+  S3ExpressIdentityCacheEntry,
+  S3ExpressIdentityProviderImpl,
+  SignatureV4S3Express,
+  NODE_DISABLE_S3_EXPRESS_SESSION_AUTH_OPTIONS,
+  getS3ExpressPlugin,
+  s3ExpressMiddleware,
+  s3ExpressMiddlewareOptions,
+  getS3ExpressHttpSigningPlugin,
+  s3ExpressHttpSigningMiddleware,
+  s3ExpressHttpSigningMiddlewareOptions,
+  throw200ExceptionsMiddleware,
+  throw200ExceptionsMiddlewareOptions,
+  getThrow200ExceptionsPlugin,
+  validateBucketNameMiddleware,
+  validateBucketNameMiddlewareOptions,
+  getValidateBucketNamePlugin,
+  S3RestXmlProtocol,
+  NODE_DISABLE_MULTIREGION_ACCESS_POINT_CONFIG_OPTIONS,
+  NODE_DISABLE_MULTIREGION_ACCESS_POINT_ENV_NAME,
+  NODE_DISABLE_MULTIREGION_ACCESS_POINT_INI_NAME,
+  NODE_USE_ARN_REGION_CONFIG_OPTIONS,
+  NODE_USE_ARN_REGION_ENV_NAME,
+  NODE_USE_ARN_REGION_INI_NAME,
+  bucketEndpointMiddleware,
+  bucketEndpointMiddlewareOptions,
+  getBucketEndpointPlugin,
+  bucketHostname,
+  resolveBucketEndpointConfig,
+  getArnResources,
+  getSuffixForArnEndpoint,
+  validateOutpostService,
+  validatePartition,
+  validateAccountId,
+  validateRegion,
+  validateDNSHostLabel,
+  validateNoDualstack,
+  validateNoFIPS,
+  addExpectContinueMiddleware,
+  addExpectContinueMiddlewareOptions,
+  getAddExpectContinuePlugin,
+  locationConstraintMiddleware,
+  locationConstraintMiddlewareOptions,
+  getLocationConstraintPlugin,
+  resolveLocationConstraintConfig,
+  ssecMiddleware,
+  ssecMiddlewareOptions,
+  getSsecPlugin,
+  isValidBase64EncodedSSECustomerKey,
+} from "@aws-sdk/middleware-sdk-s3/s3";
+
+export type {
+  S3InputConfig,
+  S3ResolvedConfig,
+  S3ExpressIdentity,
+  S3ExpressIdentityProvider,
+  BucketHostname,
+  BucketEndpointInputConfig,
+  BucketEndpointResolvedConfig,
+  LocationConstraintInputConfig,
+  LocationConstraintResolvedConfig,
+} from "@aws-sdk/middleware-sdk-s3/s3";
+
+export {
+  resolveS3ControlConfig,
+  getProcessArnablesPlugin,
+  parseOutpostArnablesMiddleaware,
+  parseOutpostArnablesMiddleawareOptions,
+  updateArnablesRequestMiddleware,
+  updateArnablesRequestMiddlewareOptions,
+  getOutpostEndpoint,
+  hostPrefixDeduplicationMiddleware,
+  hostPrefixDeduplicationMiddlewareOptions,
+  getHostPrefixDeduplicationPlugin,
+  redirectFromPostIdMiddleware,
+  redirectFromPostIdMiddlewareOptions,
+  getRedirectFromPostIdPlugin,
+} from "@aws-sdk/middleware-sdk-s3/s3-control";
+
+export type {
+  S3ControlInputConfig,
+  S3ControlResolvedConfig,
+  RedirectFromPostIdMiddlewareConfig,
+} from "@aws-sdk/middleware-sdk-s3/s3-control";

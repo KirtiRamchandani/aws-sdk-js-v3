@@ -32,15 +32,35 @@ public enum AwsDependency implements Dependency {
     CREDENTIAL_PROVIDER_NODE(NORMAL_DEPENDENCY, "@aws-sdk/credential-provider-node"),
     ACCEPT_HEADER(NORMAL_DEPENDENCY, "@aws-sdk/middleware-sdk-api-gateway"),
     S3_MIDDLEWARE(NORMAL_DEPENDENCY, "@aws-sdk/middleware-sdk-s3"),
+    /**
+     * @deprecated use {@code @aws-sdk/middleware-sdk-s3/s3} via {@link AwsSdkS3Submodules#S3}.
+     */
+    @Deprecated
     ADD_EXPECT_CONTINUE(NORMAL_DEPENDENCY, "@aws-sdk/middleware-expect-continue"),
     GLACIER_MIDDLEWARE(NORMAL_DEPENDENCY, "@aws-sdk/middleware-sdk-glacier"),
     MACHINELEARNING_MIDDLEWARE(NORMAL_DEPENDENCY, "@aws-sdk/middleware-sdk-machinelearning"),
+    /**
+     * @deprecated use {@code @aws-sdk/middleware-sdk-s3/s3-control} via {@link AwsSdkS3Submodules#S3_CONTROL}.
+     */
+    @Deprecated
     S3_CONTROL_MIDDLEWARE(NORMAL_DEPENDENCY, "@aws-sdk/middleware-sdk-s3-control"),
+    /**
+     * @deprecated use {@code @aws-sdk/middleware-sdk-s3/s3} via {@link AwsSdkS3Submodules#S3}.
+     */
+    @Deprecated
     SSEC_MIDDLEWARE(NORMAL_DEPENDENCY, "@aws-sdk/middleware-ssec"),
     RDS_MIDDLEWARE(NORMAL_DEPENDENCY, "@aws-sdk/middleware-sdk-rds"),
+    /**
+     * @deprecated use {@code @aws-sdk/middleware-sdk-s3/s3} via {@link AwsSdkS3Submodules#S3}.
+     */
+    @Deprecated
     LOCATION_CONSTRAINT(NORMAL_DEPENDENCY, "@aws-sdk/middleware-location-constraint"),
     ROUTE53_MIDDLEWARE(NORMAL_DEPENDENCY, "@aws-sdk/middleware-sdk-route53"),
     EC2_MIDDLEWARE(NORMAL_DEPENDENCY, "@aws-sdk/middleware-sdk-ec2"),
+    /**
+     * @deprecated use {@code @aws-sdk/middleware-sdk-s3/s3} via {@link AwsSdkS3Submodules#S3}.
+     */
+    @Deprecated
     BUCKET_ENDPOINT_MIDDLEWARE(NORMAL_DEPENDENCY, "@aws-sdk/middleware-bucket-endpoint"),
     SQS_MIDDLEWARE(NORMAL_DEPENDENCY, "@aws-sdk/middleware-sdk-sqs"),
     BODY_CHECKSUM_GENERATOR_BROWSER(NORMAL_DEPENDENCY, "@aws-sdk/body-checksum-browser"),
